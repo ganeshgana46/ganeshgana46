@@ -47,7 +47,7 @@ I enjoy developing systems that combine intelligent retrieval, LLM orchestration
 ### 💻 Programming & Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,fastapi,flask,postgres,redis,docker,git,github" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,git,github" />
 </p>
 
 ### 🧠 Generative AI & LLM Engineering
@@ -110,20 +110,6 @@ I enjoy developing systems that combine intelligent retrieval, LLM orchestration
 
 - 🥇 Oracle Agentic AI Foundations Associate – Oracle University
 - 🎓 Frontend Development Certification – Digital Lync
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ganeshgana46&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganeshgana46&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=ganeshgana46&theme=tokyonight&hide_border=true" />
-
-</div>
 
 ---
 
