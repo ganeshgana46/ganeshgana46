@@ -46,30 +46,30 @@ I enjoy developing systems that combine intelligent retrieval, LLM orchestration
 
 ### 💻 Programming & Backend
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,git,github" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,git,github" />
 </p>
 
 ### 🧠 Generative AI & LLM Engineering
 
-<p>
-<img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LLMs-0A66C2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain" />
-<img src="https://img.shields.io/badge/LangGraph-2E8B57?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-6A5ACD?style=for-the-badge" />
+<p align="left">
+  <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLMs-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain" />
+  <img src="https://img.shields.io/badge/LangGraph-2E8B57?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-6A5ACD?style=for-the-badge" />
 </p>
 
 ### 🔎 RAG & Vector Search
 
-<p>
-<img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Multimodal_RAG-8A2BE2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant" />
-<img src="https://img.shields.io/badge/Embeddings-0078D4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Hybrid_Search-008080?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LangSmith-333333?style=for-the-badge" />
+<p align="left">
+  <img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Multimodal_RAG-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant" />
+  <img src="https://img.shields.io/badge/Embeddings-0078D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Hybrid_Search-008080?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangSmith-333333?style=for-the-badge" />
 </p>
 
 ---
